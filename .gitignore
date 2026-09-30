@@ -1,0 +1,12 @@
+.DS_Store
+.env
+.venv
+.browser
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+build/
+dist/
+data/
