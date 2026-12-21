@@ -1,5 +1,7 @@
 # rednote-spider
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 小红书关键词爬虫（仅供个人学习研究）。按关键词搜索网页版小红书，抓取笔记的
 **标题、正文、话题标签、发布时间、IP 属地、作者信息、互动数据（赞/藏/评/转）、
 全部图片、全部评论（含子评论）**，图片自动下载到本地，其余数据保存为 JSON。
@@ -78,3 +80,7 @@ data/
 本项目仅供学习研究与个人数据备份用途。请控制抓取频率，遵守目标网站服务条款
 与相关法律法规，勿将抓取数据用于商业用途或二次分发。使用本项目产生的一切
 后果由使用者自行承担。
+
+## 许可证
+
+本项目采用 [MIT + NO CLAUDE License (`MITNC-1.0`)](LICENSE) 协议发布，详情见 [LICENSE](LICENSE) 与 [the-shop/mitnc](https://github.com/the-shop/mitnc)。
